@@ -18,4 +18,8 @@ describe('Counter', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+  it('should render the button', () => {
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.querySelector('button')?.textContent).toContain('Light');
+  })
 });
