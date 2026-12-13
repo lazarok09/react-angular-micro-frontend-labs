@@ -1,4 +1,4 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, effect, signal } from '@angular/core';
 
 @Component({
   imports: [],
@@ -22,4 +22,7 @@ export class Counter {
   protected resetCounter() {
     this.counterValue.set(0)
   }
+  private readonly logCounterValue = effect(() => {
+    console.log(this.counterValue());
+  })
 }
