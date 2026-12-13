@@ -1,0 +1,19 @@
+.spacer {
+  flex: 1 1 auto;
+}
+
+.header {
+  padding: 0 6px;
+  position: relative;
+  box-shadow: 0 1px 8px rgba(0,0,0,.3);
+  z-index: 9;
+}
+.header .branding {
+  display: flex;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: auto 0;
+  line-height: 50px;
+  padding: 0 64px 0 8px;
+}

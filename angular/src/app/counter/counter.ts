@@ -1,7 +1,8 @@
 import { Component, computed, effect, signal } from '@angular/core';
+import { MatButtonModule } from '@angular/material/button';
 
 @Component({
-  imports: [],
+  imports: [MatButtonModule],
   selector: 'app-counter',
   styleUrl: './counter.css',
   templateUrl: './counter.html',
