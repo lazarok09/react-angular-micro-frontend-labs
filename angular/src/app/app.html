@@ -1,10 +1,16 @@
-<div class="flex w-48 h-48  gap-2">
-  <app-counter className="light" innerText="Light">
-  </app-counter>
+<div class="min-h-dvh flex flex-col">
+  <header class="h-8 w-auto bg-red-500"></header>
 
-  <app-counter className="dark"  innerText="Dark">
-  </app-counter>
+  <main class="flex flex-1 justify-between  w-full">
+    <div class="flex justify-between max-w-230 mx-auto">
+    <app-counter />
+    </div>
+
+
+  </main>
+
+  <footer class="h-8 w-auto bg-red-500"></footer>
 </div>
 
-
+<!--  <app-button className="light" innerText="Light"> </app-button>  -->
 <router-outlet />

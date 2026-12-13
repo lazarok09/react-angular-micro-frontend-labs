@@ -1,0 +1,15 @@
+
+button {
+  padding: 16px;
+  border: 1px dashed gray;
+}
+
+.dark {
+  background: black;
+  color: white;
+}
+
+.light {
+  background: white;
+  color: black;
+}

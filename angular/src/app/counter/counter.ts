@@ -1,4 +1,4 @@
-import { Component,  input } from '@angular/core';
+import { Component, computed, signal } from '@angular/core';
 
 @Component({
   imports: [],
@@ -7,26 +7,19 @@ import { Component,  input } from '@angular/core';
   templateUrl: './counter.html',
 })
 export class Counter {
-  className = input("");
-  innerText = input("");
-  protected isDisabled = false;
+  counterValue = signal(0);
 
-  protected alertText(prop: string) {
-    alert(`I am a very nice butto with the theme ${prop}`);
+  protected doubleCount = computed(() => {
+  return this.counterValue() * 2
+  })
+
+  protected increaseCounter() {
+    this.counterValue.update((value) => value + 1);
   }
-
-  protected onClick() {
-    const value = this.innerText().toLowerCase();
-    console.log(value);
-    switch (value) {
-      case 'light':
-        this.alertText( value);
-        break
-      case 'dark':
-        this.alertText( value);
-
-        break;
-    }
+  protected decreaseCounter() {
+    this.counterValue.update((value) => value - 1);
   }
-
+  protected resetCounter() {
+    this.counterValue.set(0)
+  }
 }

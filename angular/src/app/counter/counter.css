@@ -1,9 +1,19 @@
-
 button {
-  padding: 16px;
-  border: 1px dashed gray;
+  border-radius: 0.8rem;
 }
+.button {
+  min-width: 128px;
 
+  padding: 2px 4px;
+  border: 2px solid black;
+  cursor: pointer;
+}
+.reset {
+  background: purple;
+  color: white;
+  border-radius: 0rem;
+  border: none;
+}
 .dark {
   background: black;
   color: white;

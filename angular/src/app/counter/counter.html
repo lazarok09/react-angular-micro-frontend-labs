@@ -1,3 +1,15 @@
-<button class="{{className()}}" [disabled]="isDisabled" (click)="onClick()">
-  {{innerText()}}
-</button>
+<section class="flex flex-col px-2 gap-1">
+  <h3 class="text-4xl font-bold">This is my counter!!</h3>
+
+  <div class="border-b-red-50">
+    <h4 class="text-2xl">Counter {{counterValue()}}</h4>
+    <h4 class="text-2xl">Double counter {{doubleCount()}}</h4>
+  </div>
+
+    <div class="flex gap-4 justify-between">
+      <button class="button" (click)="increaseCounter()">Hit me to up</button>
+      <button class="button" (click)="decreaseCounter()">Down</button>
+      <button class="button reset" (click)="resetCounter()">Reset me</button>
+    </div>
+
+</section>
